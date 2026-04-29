@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>StartENEM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo-area">
+    <img src="logo.png.jpeg" alt="StartENEM Logo">
+    <h1>StartENEM</h1>
+  </div>
+
+  <nav>
+    <a href="#">Início</a>
+    <a href="#">Recursos</a>
+    <a href="#login">Login</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h2>Prepare-se para o ENEM com quem entende</h2>
+    <p>Plataforma gratuita e acessível para estudantes da rede pública</p>
+
+    <div class="buttons">
+      <button class="primary">Começar Agora</button>
+      <button class="secondary">Ver Aulas</button>
+    </div>
+  </div>
+
+  <div class="hero-img">
+    <img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png">
+  </div>
+</section>
+
+<section class="benefits">
+  <h2>Por que usar o StartENEM?</h2>
+
+  <div class="grid">
+    <div class="card"><h3>📚 Conteúdo Completo</h3></div>
+    <div class="card"><h3>📝 Redação Corrigida</h3></div>
+    <div class="card"><h3>📊 Acompanhamento</h3></div>
+    <div class="card"><h3>💸 Gratuito</h3></div>
+  </div>
+</section>
+
+<section id="login" class="login-section">
+  <h2>Acesse sua conta</h2>
+
+  <div class="login-box">
+    <input id="email" type="text" placeholder="Email">
+    <input id="senha" type="password" placeholder="Senha">
+
+    <select id="tipo">
+      <option value="aluno">Aluno</option>
+      <option value="professor">Professor</option>
+      <option value="admin">Administrador</option>
+    </select>
+
+    <button onclick="cadastrar()">Cadastrar</button>
+    <button onclick="login()">Entrar</button>
+
+    <p id="msg"></p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 StartENEM</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

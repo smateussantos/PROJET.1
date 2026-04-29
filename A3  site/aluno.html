@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Área do Aluno</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <h1>Área do Aluno</h1>
+  <button onclick="logout()">Sair</button>
+</header>
+
+<section class="dashboard">
+  <h2>Bem-vindo, <span id="userEmail"></span></h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>📊 Progresso</h3>
+      <input type="number" id="progressoInput" placeholder="Digite %">
+      <button onclick="salvarProgresso()">Salvar</button>
+      <p>Atual: <span id="progresso"></span>%</p>
+    </div>
+
+    <div class="card">
+      <h3>📝 Enviar Redação</h3>
+      <textarea id="redacao" placeholder="Digite sua redação"></textarea>
+      <button onclick="salvarRedacao()">Enviar</button>
+      <p id="statusRedacao"></p>
+    </div>
+
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

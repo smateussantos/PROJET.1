@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Área do Professor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <h1>Área do Professor</h1>
+  <button onclick="logout()">Sair</button>
+</header>
+
+<section class="dashboard">
+  <h2>Correção de Redações</h2>
+
+  <div class="card">
+    <h3>Redação do Aluno</h3>
+    <p id="textoRedacao">Nenhuma redação enviada</p>
+  </div>
+
+  <div class="card">
+    <h3>Corrigir</h3>
+    
+    <input type="number" id="nota" placeholder="Nota (0 a 1000)">
+    <textarea id="feedback" placeholder="Digite o feedback"></textarea>
+
+    <button onclick="corrigirRedacao()">Salvar Correção</button>
+
+    <p id="statusCorrecao"></p>
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
